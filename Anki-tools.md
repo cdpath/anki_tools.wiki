@@ -1,3 +1,0 @@
-- PopClip Extension
-- Alfred Workflow
-- JSBox extension
