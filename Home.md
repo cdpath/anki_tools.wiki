@@ -1,3 +1,4 @@
-- PopClip Extension
+- [PopClip Extension](https://github.com/cdpath/anki_tools/wiki/PopClip-Extension)
+- [Anki Add-ons](https://github.com/cdpath/anki_tools/wiki/Anki-Add-ons)
 - Alfred Workflow
 - JSBox Extension
